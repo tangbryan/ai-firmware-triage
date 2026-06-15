@@ -1,0 +1,25 @@
+services:
+  ai-service:
+    build: ./ai-service
+    ports:
+      - "8088:8088"
+    environment:
+      # Pass an Anthropic key through to enable the Claude agent layer.
+      # Without it, Aegis falls back to deterministic RAG+ML triage.
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - AEGIS_CLAUDE_MODEL=claude-opus-4-8
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8088/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  cli:
+    build: ./cli
+    depends_on:
+      ai-service:
+        condition: service_healthy
+    environment:
+      - AEGIS_API_URL=http://ai-service:8088
+    # Demo run: print the inventory once the service is healthy.
+    command: ["inventory"]

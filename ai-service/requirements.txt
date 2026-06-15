@@ -1,0 +1,17 @@
+# Core service
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+
+# AI / RAG
+anthropic>=0.69.0
+sentence-transformers==3.3.1
+numpy==2.2.1
+
+# ML risk model
+scikit-learn==1.6.0
+joblib==1.4.2
+
+# Dev / test
+pytest==8.3.4
+httpx==0.28.1

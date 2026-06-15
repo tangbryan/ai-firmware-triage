@@ -1,0 +1,406 @@
+[
+  {
+    "node_id": "rack1-node01",
+    "hostname": "edge-gw-01.dc1.aegis.example",
+    "asset_criticality": "mission_critical",
+    "internet_facing": true,
+    "components": [
+      {
+        "component_id": "bmc-ilo5",
+        "name": "iLO Management Controller",
+        "vendor": "HPE",
+        "model": "iLO 5",
+        "version": "2.44",
+        "installed_at": "2022-06-01T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BMC"
+      },
+      {
+        "component_id": "bios-uefi",
+        "name": "System BIOS",
+        "vendor": "AMI",
+        "model": "Aptio V UEFI",
+        "version": "1.42",
+        "installed_at": "2022-06-01T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BIOS"
+      },
+      {
+        "component_id": "nic-bcm5719",
+        "name": "Ethernet Controller",
+        "vendor": "Broadcom",
+        "model": "BCM5719",
+        "version": "5.10",
+        "installed_at": "2021-11-15T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/NIC.1"
+      },
+      {
+        "component_id": "tpm-ftpm",
+        "name": "Platform Trust Module",
+        "vendor": "Intel",
+        "model": "fTPM",
+        "version": "3.2",
+        "installed_at": "2022-06-01T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/TPM"
+      }
+    ]
+  },
+  {
+    "node_id": "rack1-node04",
+    "hostname": "db-primary-01.dc1.aegis.example",
+    "asset_criticality": "mission_critical",
+    "internet_facing": false,
+    "components": [
+      {
+        "component_id": "bmc-idrac9",
+        "name": "iDRAC Management Controller",
+        "vendor": "Dell",
+        "model": "iDRAC9",
+        "version": "4.20",
+        "installed_at": "2022-02-10T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/iDRAC.Embedded.1"
+      },
+      {
+        "component_id": "bios-poweredge",
+        "name": "System BIOS",
+        "vendor": "Dell",
+        "model": "PowerEdge BIOS",
+        "version": "2.11",
+        "installed_at": "2022-02-10T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BIOS"
+      },
+      {
+        "component_id": "nic-x710",
+        "name": "Converged Network Adapter",
+        "vendor": "Intel",
+        "model": "X710",
+        "version": "8.30",
+        "installed_at": "2022-02-10T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/NIC.Integrated.1"
+      },
+      {
+        "component_id": "drive-sas",
+        "name": "Storage Backplane Controller",
+        "vendor": "Marvell",
+        "model": "SAS Controller",
+        "version": "2.07",
+        "installed_at": "2021-12-01T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/Backplane.1"
+      }
+    ]
+  },
+  {
+    "node_id": "rack2-node07",
+    "hostname": "web-front-03.dc1.aegis.example",
+    "asset_criticality": "high",
+    "internet_facing": true,
+    "components": [
+      {
+        "component_id": "bmc-xcc",
+        "name": "XClarity Management Controller",
+        "vendor": "Lenovo",
+        "model": "XClarity Controller",
+        "version": "3.10",
+        "installed_at": "2023-01-20T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BMC"
+      },
+      {
+        "component_id": "bios-thinksystem",
+        "name": "System BIOS",
+        "vendor": "Lenovo",
+        "model": "ThinkSystem BIOS",
+        "version": "2.60",
+        "installed_at": "2023-01-20T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BIOS"
+      },
+      {
+        "component_id": "nic-bcm57414",
+        "name": "25GbE Network Adapter",
+        "vendor": "Broadcom",
+        "model": "BCM57414",
+        "version": "21.40",
+        "installed_at": "2023-01-20T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/NIC.Slot.1"
+      }
+    ]
+  },
+  {
+    "node_id": "rack2-node12",
+    "hostname": "app-worker-09.dc1.aegis.example",
+    "asset_criticality": "medium",
+    "internet_facing": false,
+    "components": [
+      {
+        "component_id": "bmc-megarac",
+        "name": "MegaRAC Management Controller",
+        "vendor": "AMI",
+        "model": "MegaRAC BMC",
+        "version": "1.18",
+        "installed_at": "2021-09-30T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BMC"
+      },
+      {
+        "component_id": "bios-uefi",
+        "name": "System BIOS",
+        "vendor": "AMI",
+        "model": "Aptio V UEFI",
+        "version": "1.33",
+        "installed_at": "2021-09-30T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BIOS"
+      },
+      {
+        "component_id": "nic-bcm5720",
+        "name": "Ethernet Controller",
+        "vendor": "Broadcom",
+        "model": "BCM5720",
+        "version": "1.31",
+        "installed_at": "2021-09-30T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/NIC.1"
+      },
+      {
+        "component_id": "me-firmware",
+        "name": "Management Engine",
+        "vendor": "Intel",
+        "model": "Management Engine",
+        "version": "14.5",
+        "installed_at": "2021-09-30T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/ME"
+      }
+    ]
+  },
+  {
+    "node_id": "rack3-node02",
+    "hostname": "storage-node-02.dc2.aegis.example",
+    "asset_criticality": "high",
+    "internet_facing": false,
+    "components": [
+      {
+        "component_id": "bmc-x12",
+        "name": "Supermicro Management Controller",
+        "vendor": "Supermicro",
+        "model": "X12 BMC",
+        "version": "1.05",
+        "installed_at": "2022-08-14T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BMC"
+      },
+      {
+        "component_id": "drive-ssd",
+        "name": "Self-Encrypting Drive",
+        "vendor": "Marvell",
+        "model": "SSD Firmware",
+        "version": "4.12",
+        "installed_at": "2022-08-14T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/Disk.0"
+      },
+      {
+        "component_id": "drive-backplane",
+        "name": "Storage Backplane Controller",
+        "vendor": "Marvell",
+        "model": "Backplane Controller",
+        "version": "2.03",
+        "installed_at": "2022-08-14T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/Backplane.1"
+      }
+    ]
+  },
+  {
+    "node_id": "rack3-node08",
+    "hostname": "legacy-mgmt-01.dc2.aegis.example",
+    "asset_criticality": "medium",
+    "internet_facing": true,
+    "components": [
+      {
+        "component_id": "bmc-ilo4",
+        "name": "iLO Management Controller",
+        "vendor": "HPE",
+        "model": "iLO 4",
+        "version": "2.55",
+        "installed_at": "2019-05-04T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BMC"
+      },
+      {
+        "component_id": "bios-uefi",
+        "name": "System BIOS",
+        "vendor": "AMI",
+        "model": "Aptio V UEFI",
+        "version": "1.20",
+        "installed_at": "2019-05-04T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BIOS"
+      },
+      {
+        "component_id": "nic-bcm5719",
+        "name": "Ethernet Controller",
+        "vendor": "Broadcom",
+        "model": "BCM5719",
+        "version": "3.08",
+        "installed_at": "2019-05-04T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/NIC.1"
+      }
+    ]
+  },
+  {
+    "node_id": "rack4-node01",
+    "hostname": "auth-svc-01.dc2.aegis.example",
+    "asset_criticality": "mission_critical",
+    "internet_facing": true,
+    "components": [
+      {
+        "component_id": "bmc-xcc",
+        "name": "XClarity Management Controller",
+        "vendor": "Lenovo",
+        "model": "XClarity Controller",
+        "version": "2.88",
+        "installed_at": "2023-03-01T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BMC"
+      },
+      {
+        "component_id": "bios-thinksystem",
+        "name": "System BIOS",
+        "vendor": "Lenovo",
+        "model": "ThinkSystem BIOS",
+        "version": "2.41",
+        "installed_at": "2023-03-01T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BIOS"
+      },
+      {
+        "component_id": "nic-x710",
+        "name": "Converged Network Adapter",
+        "vendor": "Intel",
+        "model": "X710",
+        "version": "8.15",
+        "installed_at": "2023-03-01T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/NIC.Integrated.1"
+      },
+      {
+        "component_id": "tpm-module",
+        "name": "Trusted Platform Module",
+        "vendor": "Intel",
+        "model": "TPM",
+        "version": "7.2",
+        "installed_at": "2023-03-01T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/TPM"
+      }
+    ]
+  },
+  {
+    "node_id": "rack4-node10",
+    "hostname": "batch-compute-05.dc2.aegis.example",
+    "asset_criticality": "low",
+    "internet_facing": false,
+    "components": [
+      {
+        "component_id": "bmc-idrac8",
+        "name": "iDRAC Management Controller",
+        "vendor": "Dell",
+        "model": "iDRAC8",
+        "version": "2.63",
+        "installed_at": "2020-04-18T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/iDRAC.Embedded.1"
+      },
+      {
+        "component_id": "bios-poweredge",
+        "name": "System BIOS",
+        "vendor": "Dell",
+        "model": "PowerEdge BIOS",
+        "version": "2.04",
+        "installed_at": "2020-04-18T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BIOS"
+      },
+      {
+        "component_id": "nic-bcm5720",
+        "name": "Ethernet Controller",
+        "vendor": "Broadcom",
+        "model": "BCM5720",
+        "version": "1.28",
+        "installed_at": "2020-04-18T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/NIC.1"
+      }
+    ]
+  },
+  {
+    "node_id": "rack5-node03",
+    "hostname": "cache-node-07.dc1.aegis.example",
+    "asset_criticality": "medium",
+    "internet_facing": false,
+    "components": [
+      {
+        "component_id": "bmc-x11",
+        "name": "Supermicro Management Controller",
+        "vendor": "Supermicro",
+        "model": "X11 BMC",
+        "version": "1.73",
+        "installed_at": "2021-07-12T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BMC"
+      },
+      {
+        "component_id": "bios-uefi",
+        "name": "System BIOS",
+        "vendor": "AMI",
+        "model": "Aptio V UEFI",
+        "version": "1.29",
+        "installed_at": "2021-07-12T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BIOS"
+      },
+      {
+        "component_id": "nic-bcm57414",
+        "name": "25GbE Network Adapter",
+        "vendor": "Broadcom",
+        "model": "BCM57414",
+        "version": "20.06",
+        "installed_at": "2021-07-12T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/NIC.Slot.1"
+      },
+      {
+        "component_id": "me-firmware",
+        "name": "Management Engine",
+        "vendor": "Intel",
+        "model": "Management Engine",
+        "version": "13.0",
+        "installed_at": "2021-07-12T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/ME"
+      }
+    ]
+  },
+  {
+    "node_id": "rack5-node11",
+    "hostname": "dmz-proxy-02.dc1.aegis.example",
+    "asset_criticality": "high",
+    "internet_facing": true,
+    "components": [
+      {
+        "component_id": "bmc-ilo5",
+        "name": "iLO Management Controller",
+        "vendor": "HPE",
+        "model": "iLO 5",
+        "version": "2.30",
+        "installed_at": "2021-10-08T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BMC"
+      },
+      {
+        "component_id": "bios-poweredge",
+        "name": "System BIOS",
+        "vendor": "Dell",
+        "model": "PowerEdge BIOS",
+        "version": "2.08",
+        "installed_at": "2021-10-08T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/BIOS"
+      },
+      {
+        "component_id": "bmc-idrac9",
+        "name": "iDRAC Management Controller",
+        "vendor": "Dell",
+        "model": "iDRAC9",
+        "version": "5.10",
+        "installed_at": "2022-05-22T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/iDRAC.Embedded.1"
+      },
+      {
+        "component_id": "nic-x710",
+        "name": "Converged Network Adapter",
+        "vendor": "Intel",
+        "model": "X710",
+        "version": "8.50",
+        "installed_at": "2022-05-22T00:00:00Z",
+        "redfish_uri": "/redfish/v1/UpdateService/FirmwareInventory/NIC.Integrated.1"
+      }
+    ]
+  }
+]

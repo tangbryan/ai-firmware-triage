@@ -1,0 +1,250 @@
+[
+  {
+    "name": "critical-rce-exposed-mission-critical",
+    "risk_score": 0.92,
+    "severity": "critical",
+    "internet_facing": true,
+    "asset_criticality": "mission_critical",
+    "expected_priority": "P0_immediate"
+  },
+  {
+    "name": "very-high-risk-internal-low-asset",
+    "risk_score": 0.85,
+    "severity": "high",
+    "internet_facing": false,
+    "asset_criticality": "low",
+    "expected_priority": "P0_immediate"
+  },
+  {
+    "name": "high-risk-exposed-mission-critical",
+    "risk_score": 0.66,
+    "severity": "critical",
+    "internet_facing": true,
+    "asset_criticality": "mission_critical",
+    "expected_priority": "P0_immediate"
+  },
+  {
+    "name": "borderline-p0-floor",
+    "risk_score": 0.80,
+    "severity": "high",
+    "internet_facing": false,
+    "asset_criticality": "high",
+    "expected_priority": "P0_immediate"
+  },
+  {
+    "name": "high-risk-exposed-but-only-high-asset",
+    "risk_score": 0.65,
+    "severity": "high",
+    "internet_facing": true,
+    "asset_criticality": "high",
+    "expected_priority": "P1_urgent"
+  },
+  {
+    "name": "high-risk-internal-medium-asset",
+    "risk_score": 0.62,
+    "severity": "high",
+    "internet_facing": false,
+    "asset_criticality": "medium",
+    "expected_priority": "P1_urgent"
+  },
+  {
+    "name": "high-risk-mission-critical-not-exposed",
+    "risk_score": 0.70,
+    "severity": "critical",
+    "internet_facing": false,
+    "asset_criticality": "mission_critical",
+    "expected_priority": "P1_urgent"
+  },
+  {
+    "name": "moderate-risk-exposed",
+    "risk_score": 0.50,
+    "severity": "high",
+    "internet_facing": true,
+    "asset_criticality": "medium",
+    "expected_priority": "P1_urgent"
+  },
+  {
+    "name": "moderate-risk-high-asset",
+    "risk_score": 0.46,
+    "severity": "high",
+    "internet_facing": false,
+    "asset_criticality": "high",
+    "expected_priority": "P1_urgent"
+  },
+  {
+    "name": "moderate-risk-mission-critical-exposed",
+    "risk_score": 0.48,
+    "severity": "critical",
+    "internet_facing": true,
+    "asset_criticality": "mission_critical",
+    "expected_priority": "P1_urgent"
+  },
+  {
+    "name": "moderate-risk-internal-medium",
+    "risk_score": 0.40,
+    "severity": "high",
+    "internet_facing": false,
+    "asset_criticality": "medium",
+    "expected_priority": "P2_scheduled"
+  },
+  {
+    "name": "moderate-risk-internal-low",
+    "risk_score": 0.35,
+    "severity": "high",
+    "internet_facing": false,
+    "asset_criticality": "low",
+    "expected_priority": "P2_scheduled"
+  },
+  {
+    "name": "moderate-risk-no-aggravator-below-p1",
+    "risk_score": 0.44,
+    "severity": "critical",
+    "internet_facing": false,
+    "asset_criticality": "medium",
+    "expected_priority": "P2_scheduled"
+  },
+  {
+    "name": "just-above-p2-floor",
+    "risk_score": 0.31,
+    "severity": "high",
+    "internet_facing": true,
+    "asset_criticality": "low",
+    "expected_priority": "P2_scheduled"
+  },
+  {
+    "name": "low-risk-severe-monitor",
+    "risk_score": 0.22,
+    "severity": "high",
+    "internet_facing": false,
+    "asset_criticality": "medium",
+    "expected_priority": "P3_monitor"
+  },
+  {
+    "name": "low-risk-severe-exposed-still-monitor",
+    "risk_score": 0.18,
+    "severity": "critical",
+    "internet_facing": true,
+    "asset_criticality": "high",
+    "expected_priority": "P3_monitor"
+  },
+  {
+    "name": "negligible-risk-severe-mission-critical",
+    "risk_score": 0.10,
+    "severity": "high",
+    "internet_facing": true,
+    "asset_criticality": "mission_critical",
+    "expected_priority": "P3_monitor"
+  },
+  {
+    "name": "negligible-risk-severe-low-asset",
+    "risk_score": 0.08,
+    "severity": "high",
+    "internet_facing": false,
+    "asset_criticality": "low",
+    "expected_priority": "P4_accept_risk"
+  },
+  {
+    "name": "medium-severity-high-model-score-capped",
+    "risk_score": 0.78,
+    "severity": "medium",
+    "internet_facing": true,
+    "asset_criticality": "high",
+    "expected_priority": "P3_monitor"
+  },
+  {
+    "name": "medium-severity-moderate-score-capped",
+    "risk_score": 0.40,
+    "severity": "medium",
+    "internet_facing": false,
+    "asset_criticality": "medium",
+    "expected_priority": "P3_monitor"
+  },
+  {
+    "name": "low-severity-nonzero-score-monitor",
+    "risk_score": 0.30,
+    "severity": "low",
+    "internet_facing": true,
+    "asset_criticality": "high",
+    "expected_priority": "P3_monitor"
+  },
+  {
+    "name": "low-severity-tiny-score-low-asset-accept",
+    "risk_score": 0.12,
+    "severity": "low",
+    "internet_facing": false,
+    "asset_criticality": "low",
+    "expected_priority": "P4_accept_risk"
+  },
+  {
+    "name": "low-severity-tiny-score-medium-asset-monitor",
+    "risk_score": 0.10,
+    "severity": "low",
+    "internet_facing": false,
+    "asset_criticality": "medium",
+    "expected_priority": "P3_monitor"
+  },
+  {
+    "name": "none-severity-high-score-capped-monitor",
+    "risk_score": 0.55,
+    "severity": "none",
+    "internet_facing": true,
+    "asset_criticality": "mission_critical",
+    "expected_priority": "P3_monitor"
+  },
+  {
+    "name": "none-severity-tiny-score-low-asset-accept",
+    "risk_score": 0.05,
+    "severity": "none",
+    "internet_facing": false,
+    "asset_criticality": "low",
+    "expected_priority": "P4_accept_risk"
+  },
+  {
+    "name": "critical-exploited-internal-mission-critical",
+    "risk_score": 0.88,
+    "severity": "critical",
+    "internet_facing": false,
+    "asset_criticality": "mission_critical",
+    "expected_priority": "P0_immediate"
+  },
+  {
+    "name": "high-risk-exposed-low-asset",
+    "risk_score": 0.61,
+    "severity": "high",
+    "internet_facing": true,
+    "asset_criticality": "low",
+    "expected_priority": "P1_urgent"
+  },
+  {
+    "name": "moderate-risk-mission-critical-internal",
+    "risk_score": 0.46,
+    "severity": "high",
+    "internet_facing": false,
+    "asset_criticality": "mission_critical",
+    "expected_priority": "P1_urgent"
+  },
+  {
+    "name": "moderate-low-risk-exposed-high-below-p1",
+    "risk_score": 0.33,
+    "severity": "critical",
+    "internet_facing": true,
+    "asset_criticality": "high",
+    "expected_priority": "P2_scheduled"
+  },
+  {
+    "name": "low-risk-severe-internal-high-monitor",
+    "risk_score": 0.16,
+    "severity": "high",
+    "internet_facing": false,
+    "asset_criticality": "high",
+    "expected_priority": "P3_monitor"
+  },
+  {
+    "name": "negligible-risk-medium-sev-low-asset-monitor",
+    "risk_score": 0.14,
+    "severity": "medium",
+    "internet_facing": false,
+    "asset_criticality": "low",
+    "expected_priority": "P4_accept_risk"
+  }
+]
